@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload Soil Data</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Upload Soil Image / Input Data</h1>
+    
+    <form id="soilForm">
+      <!-- Image Upload -->
+      <div class="form-group">
+        <label for="soilImage">Upload Soil Image:</label>
+        <input type="file" id="soilImage" accept="image/*">
+      </div>
+
+      <!-- Manual Inputs -->
+      <div class="form-group">
+        <label for="soilType">Soil Type:</label>
+        <input type="text" id="soilType" placeholder="e.g., Loamy" required>
+      </div>
+      <div class="form-group">
+        <label for="phValue">pH Value:</label>
+        <input type="number" step="0.1" id="phValue" placeholder="e.g., 6.5" required>
+      </div>
+      <div class="form-group">
+        <label for="moisture">Moisture (%):</label>
+        <input type="number" step="0.1" id="moisture" placeholder="e.g., 45" required>
+      </div>
+      <div class="form-group">
+        <label for="nutrients">Nutrients Level:</label>
+        <select id="nutrients">
+          <option value="Low">Low</option>
+          <option value="Medium">Medium</option>
+          <option value="High">High</option>
+        </select>
+      </div>
+
+      <button type="submit">Analyze Soil</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
